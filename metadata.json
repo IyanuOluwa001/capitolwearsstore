@@ -1,0 +1,6 @@
+{
+  "name": "Capitol Wears AI Store",
+  "description": "AI-powered male fashion outfit store with personalized style recommendations, outfit generator, trend forecasts, and AI stylist consultation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
